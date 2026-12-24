@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', sans-serif;
+    --font-playfair: 'Playfair Display', serif;
+  }
+
+  body {
+    @apply bg-navy-dark text-white min-h-screen font-sans antialiased;
+  }
+}
+
+@layer components {
+  .season-1-theme {
+    @apply bg-season1-court text-season1-headline;
+  }
+
+  .season-2-theme {
+    @apply bg-season2-teal text-season2-headline;
+  }
+
+  .season-1-accent {
+    @apply text-season1-arena;
+  }
+
+  .season-2-accent {
+    @apply text-season2-magenta;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
