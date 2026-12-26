@@ -1,0 +1,156 @@
+{
+ "fixtures": [
+  {
+   "src": "/assets/season-1/fixtures-day-1.jpg",
+   "title": "League: Day 1",
+   "w": 564,
+   "h": 850
+  },
+  {
+   "src": "/assets/season-1/fixtures-day-2.jpg",
+   "title": "League: Day 2",
+   "w": 1200,
+   "h": 1809
+  },
+  {
+   "src": "/assets/season-1/fixtures-day-3-morning.jpg",
+   "title": "League: Day 3 (morning)",
+   "w": 862,
+   "h": 1299
+  },
+  {
+   "src": "/assets/season-1/fixtures-day-3-evening.jpg",
+   "title": "League: Day 3 (evening)",
+   "w": 564,
+   "h": 850
+  },
+  {
+   "src": "/assets/season-1/fixtures-semifinals.jpg",
+   "title": "Semifinals",
+   "w": 1200,
+   "h": 1809
+  }
+ ],
+ "scorecards": [
+  {
+   "src": "/assets/season-1/results-day-1.jpg",
+   "title": "Day 1 results",
+   "w": 1200,
+   "h": 1698
+  },
+  {
+   "src": "/assets/season-1/results-day-2.jpg",
+   "title": "Day 2 results",
+   "w": 904,
+   "h": 1280
+  },
+  {
+   "src": "/assets/season-1/results-day-3.jpg",
+   "title": "Day 3 results",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-1/results-semifinals.jpg",
+   "title": "Semifinal results",
+   "w": 1200,
+   "h": 1698
+  },
+  {
+   "src": "/assets/season-1/results-final.jpg",
+   "title": "Final result",
+   "w": 1200,
+   "h": 1698
+  }
+ ],
+ "winners": [
+  {
+   "src": "/assets/season-1/champions.jpg",
+   "title": "Season 1 Champions",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "/assets/season-1/runners-up.jpg",
+   "title": "Season 1 Runners-up",
+   "w": 1400,
+   "h": 1050
+  }
+ ],
+ "gallery": [
+  {
+   "src": "/assets/season-1/gallery-1.jpg",
+   "title": "Season 1 group photo",
+   "w": 2000,
+   "h": 1500
+  },
+  {
+   "src": "/assets/season-1/gallery-2.jpg",
+   "title": "Match moment 1",
+   "w": 1280,
+   "h": 963
+  },
+  {
+   "src": "/assets/season-1/gallery-3.jpg",
+   "title": "Match moment 2",
+   "w": 963,
+   "h": 1280
+  },
+  {
+   "src": "/assets/season-1/gallery-4.jpg",
+   "title": "Match moment 3",
+   "w": 2000,
+   "h": 924
+  },
+  {
+   "src": "/assets/season-1/gallery-5.jpg",
+   "title": "Match moment 4",
+   "w": 1500,
+   "h": 2000
+  },
+  {
+   "src": "/assets/season-1/gallery-6.jpg",
+   "title": "Match moment 5",
+   "w": 1500,
+   "h": 2000
+  },
+  {
+   "src": "/assets/season-1/gallery-7.jpg",
+   "title": "Match moment 6",
+   "w": 1500,
+   "h": 2000
+  }
+ ],
+ "rules": [
+  {
+   "src": "/assets/season-1/rules-1.jpg",
+   "title": "Rulebook page 1",
+   "w": 1075,
+   "h": 1434
+  },
+  {
+   "src": "/assets/season-1/rules-2.jpg",
+   "title": "Rulebook page 2",
+   "w": 1075,
+   "h": 1508
+  },
+  {
+   "src": "/assets/season-1/rules-3.jpg",
+   "title": "Rulebook page 3",
+   "w": 1075,
+   "h": 1472
+  },
+  {
+   "src": "/assets/season-1/rules-4.jpg",
+   "title": "Rulebook page 4",
+   "w": 1075,
+   "h": 1472
+  },
+  {
+   "src": "/assets/season-1/rules-5.jpg",
+   "title": "Rulebook page 5",
+   "w": 1075,
+   "h": 1434
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "fixtures": [
+  {
+   "src": "/assets/season-2/fixtures-day-1.jpg",
+   "title": "Day 1: 11 April",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/fixtures-day-2.jpg",
+   "title": "Day 2: 12 April",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/fixtures-day-3.jpg",
+   "title": "Day 3: 13 April",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/fixtures-day-4-a.jpg",
+   "title": "Day 4: 14 April, 8:00 AM",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/fixtures-day-4-b.jpg",
+   "title": "Day 4: 14 April, 4:30 PM",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/fixtures-day-4-c.jpg",
+   "title": "Day 4: 14 April, 6:00 PM",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/fixtures-day-5.jpg",
+   "title": "Day 5: 15 April",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/fixtures-third-place.jpg",
+   "title": "Third place: 18 April",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/fixtures-final.jpg",
+   "title": "Final: 18 April",
+   "w": 1131,
+   "h": 1600
+  }
+ ],
+ "teams": [
+  {
+   "src": "/assets/season-2/team-pistons.jpg",
+   "title": "Pistons",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/team-clutch.jpg",
+   "title": "Clutch³",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/team-mavericks.jpg",
+   "title": "Mavericks",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/team-triple-threat.jpg",
+   "title": "Triple Threat",
+   "w": 1131,
+   "h": 1600
+  },
+  {
+   "src": "/assets/season-2/team-beastballers.jpg",
+   "title": "Beastballers",
+   "w": 1131,
+   "h": 1600
+  }
+ ]
+}
