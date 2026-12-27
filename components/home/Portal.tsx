@@ -15,7 +15,7 @@ export default function Portal({ font }: { font: string }) {
   // styles are written straight to the element, at most once per frame, so scrolling never re-renders React
   useEffect(() => {
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const phone = matchMedia('(pointer: coarse)').matches; // animating a blur stutters on phones
+    const phone = matchMedia('(pointer: coarse)').matches;
     let frame = 0;
     const draw = () => {
       frame = 0;
@@ -25,7 +25,10 @@ export default function Portal({ font }: { font: string }) {
       const style = panel.current!.style;
       style.transform = `translateZ(0) scale(${0.2 + 0.8 * p})`;
       style.opacity = String(0.12 + 0.88 * p);
-      style.filter = !phone && p < 1 ? `blur(${(1 - p) * 14}px)` : 'none';
+      // phones change the blur in 2px steps, so it is repainted far less often
+      const blur = phone ? Math.round((1 - p) * 6) * 2 : (1 - p) * 14;
+      const filter = blur > 0 ? `blur(${blur}px)` : 'none';
+      if (style.filter !== filter) style.filter = filter;
     };
     const queue = () => { frame ||= requestAnimationFrame(draw); };
     draw();
