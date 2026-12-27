@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { BoysGirls, Reveal, Sections } from '@/components/seasons/ui';
+import { Reveal, Sections } from '@/components/seasons/ui';
 import season1 from '@/lib/season-1.json';
 import season2 from '@/lib/season-2.json';
 
@@ -51,14 +51,19 @@ export default async function SectionPage({ params }: { params: Promise<{ id: st
     <main className="pb-24">
       <h1 className="pb-8 pt-12 text-center text-5xl font-black uppercase md:text-6xl">{section}</h1>
       {section === 'rules' && (
+        <p className="mx-auto mb-4 max-w-xl px-4 text-center text-lg">
+          Teams are mixed. The girls play their match first: 12 minutes or first to 21 points.
+        </p>
+      )}
+      {section === 'rules' && (
         <p className="mb-8 text-center">
           <a href="/assets/season-1/rulebook.pdf" download className="text-xl underline">Download the rulebook (PDF)</a>
         </p>
       )}
       {sheets ? (
-        section === 'scorecards' ? <BoysGirls>{grid(sheets)}</BoysGirls> : section === 'fixtures' && id === '1' ? framed(sheets) : grid(sheets)
+        section === 'fixtures' && id === '1' ? framed(sheets) : grid(sheets)
       ) : (
-        <Sections key={section} name={section} split={section !== 'gallery'} />
+        <Sections key={section} name={section} />
       )}
     </main>
   );

@@ -68,44 +68,17 @@ export function Poster({ src }: { src: string }) {
   );
 }
 
-export function Sections({ name, split }: { name: string; split: boolean }) {
-  const [who, setWho] = useState('Boys');
+export function Sections({ name }: { name: string }) {
   return (
-    <>
-      {split && (
-        <div className="flex justify-center gap-3">
-          {['Boys', 'Girls'].map((g) => (
-            <button key={g} onClick={() => { sfx('bounce'); setWho(g); }}
-              className={`${btn} ${who === g ? 'bg-white text-black' : 'bg-white/10'}`}>{g}</button>
-          ))}
-        </div>
-      )}
-      <div key={who} className="mx-auto max-w-3xl space-y-24 px-4 py-24">
-        {[1, 2, 3, 4].map((n) => (
-          <Reveal key={n}>
-            <div className="relative overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-br from-white/20 via-white/5 to-white/10 p-12 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.5),0_24px_60px_rgba(0,0,0,0.5)] md:backdrop-blur-xl before:absolute before:inset-x-0 before:top-0 before:h-1/2 before:bg-gradient-to-b before:from-white/15 before:to-transparent">
-              <p className="text-2xl font-bold capitalize">{split ? `${who} ` : ''}{name}</p>
-              <p className="mt-2 opacity-70">Coming soon</p>
-            </div>
-          </Reveal>
-        ))}
-      </div>
-    </>
-  );
-}
-
-// Boys shows the content; Girls stays empty until its sheets arrive
-export function BoysGirls({ children }: { children: ReactNode }) {
-  const [who, setWho] = useState('Boys');
-  return (
-    <>
-      <div className="mb-8 flex justify-center gap-3">
-        {['Boys', 'Girls'].map((g) => (
-          <button key={g} onClick={() => { sfx('bounce'); setWho(g); }}
-            className={`${btn} ${who === g ? 'bg-white text-black' : 'bg-white/10'}`}>{g}</button>
-        ))}
-      </div>
-      {who === 'Boys' ? children : <p className="py-24 text-center text-2xl font-bold">Girls scorecards coming soon</p>}
-    </>
+    <div className="mx-auto max-w-3xl space-y-24 px-4 py-24">
+      {[1, 2, 3, 4].map((n) => (
+        <Reveal key={n}>
+          <div className="relative overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-br from-white/20 via-white/5 to-white/10 p-12 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.5),0_24px_60px_rgba(0,0,0,0.5)] md:backdrop-blur-xl">
+            <p className="text-2xl capitalize">{name}</p>
+            <p className="mt-2 opacity-70">Coming soon</p>
+          </div>
+        </Reveal>
+      ))}
+    </div>
   );
 }

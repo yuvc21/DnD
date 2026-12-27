@@ -36,3 +36,8 @@
     text-wrap: balance;
   }
 }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes rise-in { from { opacity: 0; transform: translateY(18px); filter: blur(6px); } }
+.page-fade { animation: fade-in 0.45s ease-out; }
+.section-fade { animation: rise-in 0.45s ease-out; }
+@media (prefers-reduced-motion: reduce) { .page-fade, .section-fade { animation: none; } }

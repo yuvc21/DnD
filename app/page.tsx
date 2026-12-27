@@ -31,7 +31,8 @@ export default function HomePage() {
       <section className={section}>
         <Reveal>
           <h2 className={big}>Three on three</h2>
-          <p className="mt-4 text-lg">The NIT Agartala league, with separate boys’ and girls’ competitions.</p>
+          <p className="mt-4 text-lg">The NIT Agartala league, dunk, drive and conquer the court!</p>
+          <p className="mt-2 text-[#8fc4ee]">Mixed teams of girls and boys</p>
         </Reveal>
       </section>
       <Portal font={anton.className} />
