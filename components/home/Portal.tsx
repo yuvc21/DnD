@@ -41,7 +41,7 @@ export default function Portal({ font }: { font: string }) {
     };
   }, []);
   return (
-    <section ref={ref} className="h-[260vh]">
+    <section ref={ref} className="h-[225svh] md:h-[260vh]">
       <div className="sticky top-0 grid h-[100svh] place-items-center overflow-hidden px-4">
         <div
           className="w-full max-w-3xl rounded-3xl border border-white/25 bg-[#0b1330]/80 p-5 md:p-8"
