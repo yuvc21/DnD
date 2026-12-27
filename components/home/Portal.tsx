@@ -1,7 +1,7 @@
 'use client';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 
 const seasons = [
   { id: 1, poster: '/assets/season-1-poster.jpeg' },
@@ -11,29 +11,39 @@ const seasons = [
 
 export default function Portal({ font }: { font: string }) {
   const ref = useRef<HTMLElement>(null);
-  const [p, setP] = useState(0);
+  const panel = useRef<HTMLDivElement>(null);
+  // styles are written straight to the element, at most once per frame, so scrolling never re-renders React
   useEffect(() => {
-    const update = () => {
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return setP(1);
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const phone = matchMedia('(pointer: coarse)').matches; // animating a blur stutters on phones
+    let frame = 0;
+    const draw = () => {
+      frame = 0;
       const r = ref.current!.getBoundingClientRect();
-      setP(Math.min(1, Math.max(0, (innerHeight - r.top) / (r.height * 0.85))));
+      const view = ref.current!.firstElementChild!.clientHeight; // steady while the address bar moves
+      const p = still ? 1 : Math.min(1, Math.max(0, (view - r.top) / (r.height * 0.85)));
+      const style = panel.current!.style;
+      style.transform = `translateZ(0) scale(${0.2 + 0.8 * p})`;
+      style.opacity = String(0.12 + 0.88 * p);
+      style.filter = !phone && p < 1 ? `blur(${(1 - p) * 14}px)` : 'none';
     };
-    update();
-    addEventListener('scroll', update, { passive: true });
-    addEventListener('resize', update);
-    return () => { removeEventListener('scroll', update); removeEventListener('resize', update); };
+    const queue = () => { frame ||= requestAnimationFrame(draw); };
+    draw();
+    addEventListener('scroll', queue, { passive: true });
+    addEventListener('resize', queue);
+    return () => {
+      cancelAnimationFrame(frame);
+      removeEventListener('scroll', queue);
+      removeEventListener('resize', queue);
+    };
   }, []);
   return (
     <section ref={ref} className="h-[260vh]">
-      <div className="sticky top-0 grid h-screen place-items-center overflow-hidden px-4">
+      <div className="sticky top-0 grid h-[100svh] place-items-center overflow-hidden px-4">
         <div
           className="w-full max-w-3xl rounded-3xl border border-white/25 bg-[#0b1330]/80 p-5 md:p-8"
-          style={{
-            transform: `scale(${0.2 + 0.8 * p})`,
-            // barely there on entering the screen, sharp by the time it arrives
-            opacity: 0.12 + 0.88 * p,
-            filter: p < 1 ? `blur(${(1 - p) * 14}px)` : 'none',
-          }}>
+          ref={panel}
+          style={{ opacity: 0.12, transform: 'scale(0.2)' }}>
         <h2 className={`${font} mb-8 text-center text-4xl uppercase md:text-6xl`}>Pick a season</h2>
         <div className="grid grid-cols-3 gap-3 md:gap-6">
           {seasons.map((s) => (

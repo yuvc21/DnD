@@ -9,7 +9,7 @@ import { sfx } from './sfx';
 const poppins = Poppins({ weight: '600', subsets: ['latin'] });
 
 // glossy pill: bright top half, soft glow, a shine that sweeps across on hover
-const btn = `${poppins.className} relative overflow-hidden rounded-full border border-white/25 px-5 py-3 font-bold uppercase backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.55),inset_0_-10px_20px_rgba(0,0,0,0.25),0_8px_24px_rgba(0,0,0,0.45)] transition active:scale-95 before:absolute before:inset-x-3 before:top-0.5 before:h-2/5 before:rounded-full before:bg-gradient-to-b before:from-white/40 before:to-transparent after:absolute after:inset-y-0 after:-left-1/2 after:w-1/3 after:-skew-x-12 after:bg-white/30 after:blur-sm after:transition-all after:duration-700 hover:after:left-[130%]`;
+const btn = `${poppins.className} relative overflow-hidden rounded-full border border-white/25 px-5 py-3 font-bold uppercase md:backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.55),inset_0_-10px_20px_rgba(0,0,0,0.25),0_8px_24px_rgba(0,0,0,0.45)] transition active:scale-95 before:absolute before:inset-x-3 before:top-0.5 before:h-2/5 before:rounded-full before:bg-gradient-to-b before:from-white/40 before:to-transparent after:absolute after:inset-y-0 after:-left-1/2 after:w-1/3 after:-skew-x-12 after:bg-white/30 after:blur-sm after:transition-all after:duration-700 hover:after:left-[130%]`;
 
 export function Nav({ id }: { id: string }) {
   const path = usePathname();
@@ -83,7 +83,7 @@ export function Sections({ name, split }: { name: string; split: boolean }) {
       <div key={who} className="mx-auto max-w-3xl space-y-24 px-4 py-24">
         {[1, 2, 3, 4].map((n) => (
           <Reveal key={n}>
-            <div className="relative overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-br from-white/20 via-white/5 to-white/10 p-12 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.5),0_24px_60px_rgba(0,0,0,0.5)] backdrop-blur-xl before:absolute before:inset-x-0 before:top-0 before:h-1/2 before:bg-gradient-to-b before:from-white/15 before:to-transparent">
+            <div className="relative overflow-hidden rounded-3xl border border-white/20 bg-gradient-to-br from-white/20 via-white/5 to-white/10 p-12 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.5),0_24px_60px_rgba(0,0,0,0.5)] md:backdrop-blur-xl before:absolute before:inset-x-0 before:top-0 before:h-1/2 before:bg-gradient-to-b before:from-white/15 before:to-transparent">
               <p className="text-2xl font-bold capitalize">{split ? `${who} ` : ''}{name}</p>
               <p className="mt-2 opacity-70">Coming soon</p>
             </div>
